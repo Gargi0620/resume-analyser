@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import './globals.css';
-import Sidebar from './components/Sidebar';
 import AppShell from './components/AppShell';
 import { Snowfall, CursorEffect, ClickEffect } from './components/VisualEffects';
 
